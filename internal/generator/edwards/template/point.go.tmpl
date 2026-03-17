@@ -1,5 +1,8 @@
 import (
 	"crypto/subtle"
+	{{- if and (eq .Cofactor "8") (eq .Name "bls12-381") }}
+	"errors"
+	{{- end }}
 	"io"
 	"math/big"
 	"math/bits"
@@ -34,6 +37,11 @@ const (
 	sizePointCompressed = fr.Bytes
 )
 
+{{- if and (eq .Cofactor "8") (eq .Name "bls12-381") }}
+// ErrNegativeZero is returned when parsing a non-canonical negative zero encoding (ZIP-216)
+var ErrNegativeZero = errors.New("invalid encoding: negative zero")
+{{- end }}
+
 // Bytes returns the compressed point as a byte array
 // Follows https://tools.ietf.org/html/rfc8032#section-3.1,
 // as the twisted Edwards implementation is primarily used
@@ -45,11 +53,21 @@ func (p *PointAffine) Bytes() [sizePointCompressed]byte {
 
 	y := p.Y.Bytes()
 
+	{{- if and (eq .Cofactor "8") (eq .Name "bls12-381") }}
+	xBytes := p.X.Bytes()
+	if (xBytes[sizePointCompressed-1] & 1) == 1 {
+		mask = mCompressedNegative
+	} else {
+		mask = mCompressedPositive
+	}
+	{{- else }}
 	if p.X.LexicographicallyLargest() {
 		mask = mCompressedNegative
 	} else {
 		mask = mCompressedPositive
 	}
+	{{- end }}
+
 	// p.Y must be in little endian
 	y[0] |= byte(mask) // msb of y
 	for i, j := 0, sizePointCompressed-1; i < j; i, j = i+1, j-1 {
@@ -94,6 +112,24 @@ func (p *PointAffine) SetBytes(buf []byte) (int, error) {
 	for i, j := 0, sizePointCompressed-1; i < j; i, j = i+1, j-1 {
 		bufCopy[i], bufCopy[j] = bufCopy[j], bufCopy[i]
 	}
+
+	{{- if and (eq .Cofactor "8") (eq .Name "bls12-381") }}
+	isOdd := (mCompressedNegative&bufCopy[0])>>7 == 1
+	bufCopy[0] &= mUnmask
+	p.Y.SetBytes(bufCopy)
+	p.X = computeX(&p.Y)
+
+	// ZIP-216: Reject non-canonical "negative zero" encoding
+	if p.X.IsZero() && isOdd {
+		return 0, ErrNegativeZero
+	}
+
+	xBytes := p.X.Bytes()
+	xIsOdd := (xBytes[sizePointCompressed-1] & 1) == 1
+	if isOdd != xIsOdd {
+		p.X.Neg(&p.X)
+	}
+	{{- else }}
 	isLexicographicallyLargest := (mCompressedNegative&bufCopy[0])>>7 == 1
 	bufCopy[0] &= mUnmask
 	p.Y.SetBytes(bufCopy)
@@ -107,6 +143,7 @@ func (p *PointAffine) SetBytes(buf []byte) (int, error) {
 			p.X.Neg(&p.X)
 		}
 	}
+	{{- end }}
 
 	return sizePointCompressed, nil
 }
