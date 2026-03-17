@@ -8,7 +8,7 @@
 package fft
 
 import (
-	"github.com/consensys/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 func innerDIFWithTwiddles(a []koalabear.Element, twiddles []koalabear.Element, start, end, m int) {

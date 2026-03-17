@@ -13,8 +13,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/goldilocks"
-	"github.com/consensys/gnark-crypto/field/goldilocks/fft"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks/fft"
 	"github.com/stretchr/testify/require"
 )
 

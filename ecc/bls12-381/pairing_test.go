@@ -10,9 +10,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/internal/fptower"
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 )

@@ -4,8 +4,8 @@ import (
 	"path/filepath"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
-	"github.com/consensys/gnark-crypto/internal/generator/field/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/template"
 )
 
 func generateIOP(F *config.Field, outputDir string) error {

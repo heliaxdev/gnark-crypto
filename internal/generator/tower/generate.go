@@ -7,10 +7,10 @@ import (
 	"path/filepath"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/config"
-	"github.com/consensys/gnark-crypto/internal/generator/tower/asm/amd64"
-	"github.com/consensys/gnark-crypto/internal/generator/tower/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/tower/asm/amd64"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/tower/template"
 )
 
 // Generate generates a tower 2->6->12 over fp

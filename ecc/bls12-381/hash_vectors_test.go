@@ -3,8 +3,8 @@ package bls12381
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/hash_to_curve"
 )
 
 func TestG1IsogenyVectors(t *testing.T) {

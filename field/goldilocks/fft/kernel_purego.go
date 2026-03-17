@@ -6,7 +6,7 @@
 package fft
 
 import (
-	"github.com/consensys/gnark-crypto/field/goldilocks"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks"
 )
 
 func innerDIFWithTwiddles(a []goldilocks.Element, twiddles []goldilocks.Element, start, end, m int) {

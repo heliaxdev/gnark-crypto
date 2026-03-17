@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/crypto/sha3"
 
-	fr "github.com/consensys/gnark-crypto/field/goldilocks"
+	fr "github.com/heliaxdev/gnark-crypto/field/goldilocks"
 )
 
 var (

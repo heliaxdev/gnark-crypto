@@ -3,7 +3,7 @@ package fr
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 	"github.com/stretchr/testify/require"
 )
 

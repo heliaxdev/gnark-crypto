@@ -6,7 +6,7 @@
 package hash_to_curve
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bn254/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/internal/fptower"
 )
 
 // G2Sgn0 is an algebraic substitute for the notion of sign in ordered fields.

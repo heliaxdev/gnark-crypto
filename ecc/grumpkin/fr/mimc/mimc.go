@@ -11,8 +11,8 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
-	"github.com/consensys/gnark-crypto/hash"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/hash"
 
 	"golang.org/x/crypto/sha3"
 )

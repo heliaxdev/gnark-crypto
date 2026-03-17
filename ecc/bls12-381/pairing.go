@@ -6,8 +6,8 @@ package bls12381
 import (
 	"errors"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/internal/fptower"
 )
 
 // GT target group of the pairing

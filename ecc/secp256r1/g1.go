@@ -9,9 +9,9 @@ import (
 	"runtime"
 	"sync/atomic"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fp"
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fr"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fr"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // G1Affine is a point in affine coordinates (x,y)

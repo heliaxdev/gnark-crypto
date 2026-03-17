@@ -16,8 +16,8 @@ import (
 	"encoding/binary"
 	"math/rand/v2"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/field/koalabear/fft"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/fft"
 	"github.com/stretchr/testify/require"
 )
 

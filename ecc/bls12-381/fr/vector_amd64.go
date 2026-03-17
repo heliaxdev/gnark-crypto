@@ -8,8 +8,8 @@
 package fr
 
 import (
-	_ "github.com/consensys/gnark-crypto/field/asm/element_4w"
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	_ "github.com/heliaxdev/gnark-crypto/field/asm/element_4w"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 )
 
 // mu = 2^288 / q needed for partial Barrett reduction

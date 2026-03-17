@@ -8,9 +8,9 @@ package kzg
 import (
 	"io"
 
-	bls24317 "github.com/consensys/gnark-crypto/ecc/bls24-317"
+	bls24317 "github.com/heliaxdev/gnark-crypto/ecc/bls24-317"
 
-	"github.com/consensys/gnark-crypto/utils/unsafe"
+	"github.com/heliaxdev/gnark-crypto/utils/unsafe"
 )
 
 // WriteTo writes binary encoding of the ProvingKey

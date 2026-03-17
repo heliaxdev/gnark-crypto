@@ -11,7 +11,7 @@ import (
 
 	"golang.org/x/crypto/sha3"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
 )
 
 var (

@@ -4,9 +4,9 @@ import (
 	"path/filepath"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/config"
-	"github.com/consensys/gnark-crypto/internal/generator/crypto/hash/poseidon2/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/crypto/hash/poseidon2/template"
 )
 
 func Generate(conf config.Curve, baseDir string, gen *common.Generator) error {

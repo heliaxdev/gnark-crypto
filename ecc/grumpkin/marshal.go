@@ -12,9 +12,9 @@ import (
 	"reflect"
 	"sync/atomic"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // To encode G1Affine points, we mask the most significant bits with these bits to specify without ambiguity

@@ -4,10 +4,10 @@ import (
 	"errors"
 	"hash"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/field/koalabear/fft"
-	"github.com/consensys/gnark-crypto/field/koalabear/sis"
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/fft"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/sis"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 var (

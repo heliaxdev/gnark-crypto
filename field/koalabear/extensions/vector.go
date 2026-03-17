@@ -16,10 +16,10 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 )
 
 // Vector represents a vector of E4 elements

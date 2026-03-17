@@ -10,9 +10,9 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/utils"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/gen"

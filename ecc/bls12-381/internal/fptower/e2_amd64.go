@@ -6,7 +6,7 @@
 package fptower
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
 )
 
 // q + r'.r = 1, i.e., qInvNeg = - q⁻¹ mod r

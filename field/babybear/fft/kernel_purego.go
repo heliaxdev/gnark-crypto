@@ -8,7 +8,7 @@
 package fft
 
 import (
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 )
 
 func innerDIFWithTwiddles(a []babybear.Element, twiddles []babybear.Element, start, end, m int) {

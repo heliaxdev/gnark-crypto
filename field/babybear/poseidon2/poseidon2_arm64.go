@@ -8,7 +8,7 @@
 package poseidon2
 
 import (
-	fr "github.com/consensys/gnark-crypto/field/babybear"
+	fr "github.com/heliaxdev/gnark-crypto/field/babybear"
 )
 
 // q + r'.r = 1, i.e., qInvNeg = - q⁻¹ mod r

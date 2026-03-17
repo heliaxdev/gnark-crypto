@@ -8,8 +8,8 @@ package hash_to_curve
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/internal/fptower"
 )
 
 // Note: This only works for simple extensions

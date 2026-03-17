@@ -6,8 +6,8 @@
 package grumpkin
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/hash_to_curve"
 )
 
 // MapToG1 invokes the SVDW map, and guarantees that the result is in G1.

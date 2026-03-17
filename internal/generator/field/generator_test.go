@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 	"github.com/stretchr/testify/require"
 	"golang.org/x/sync/errgroup"
 )

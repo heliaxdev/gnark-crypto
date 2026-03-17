@@ -8,8 +8,8 @@ package polynomial
 import (
 	"math/bits"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 // MultiLin tracks the values of a (dense i.e. not sparse) multilinear polynomial

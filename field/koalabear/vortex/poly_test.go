@@ -4,8 +4,8 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	fext "github.com/consensys/gnark-crypto/field/koalabear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	fext "github.com/heliaxdev/gnark-crypto/field/koalabear/extensions"
 	"github.com/stretchr/testify/require"
 )
 

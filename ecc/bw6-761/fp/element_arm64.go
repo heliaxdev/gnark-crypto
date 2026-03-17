@@ -8,7 +8,7 @@
 package fp
 
 import (
-	_ "github.com/consensys/gnark-crypto/field/asm/element_12w"
+	_ "github.com/heliaxdev/gnark-crypto/field/asm/element_12w"
 )
 
 // Butterfly sets

@@ -3,11 +3,11 @@ package polynomial
 import (
 	"path/filepath"
 
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/polynomial/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/polynomial/template"
 )
 
 func Generate(conf config.FieldDependency, baseDir string, generateTests bool, gen *common.Generator) error {

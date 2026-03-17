@@ -8,7 +8,7 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/goldilocks"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks"
 )
 
 func TestEvaluate(t *testing.T) {

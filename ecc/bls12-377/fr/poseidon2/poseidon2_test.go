@@ -9,8 +9,8 @@ import (
 	"crypto/rand"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
-	"github.com/consensys/gnark-crypto/hash"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/hash"
 	"github.com/stretchr/testify/require"
 )
 

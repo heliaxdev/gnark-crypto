@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 // Polynomial represented by coefficients in the field.

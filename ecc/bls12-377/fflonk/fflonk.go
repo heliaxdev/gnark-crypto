@@ -10,10 +10,10 @@ import (
 	"hash"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr/fft"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/kzg"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/shplonk"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/kzg"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/shplonk"
 )
 
 var (

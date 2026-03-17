@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"hash"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
 )
 
 type wrappedHashToField struct {

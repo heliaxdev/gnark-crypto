@@ -10,9 +10,9 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
 )
 
 var bigIntPool = sync.Pool{

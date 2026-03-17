@@ -8,7 +8,7 @@ package sis
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
 )
 
 // precomputeTwiddlesCoset precomputes twiddlesCoset from twiddles and coset table

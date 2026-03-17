@@ -8,7 +8,7 @@
 package sis
 
 import (
-	"github.com/consensys/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 func sisShuffle_avx512(a []koalabear.Element) {

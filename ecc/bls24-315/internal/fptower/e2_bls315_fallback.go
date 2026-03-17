@@ -6,7 +6,7 @@
 
 package fptower
 
-import "github.com/consensys/gnark-crypto/ecc/bls24-315/fp"
+import "github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fp"
 
 // Mul sets z to the E2-product of x,y, returns z
 func (z *E2) Mul(x, y *E2) *E2 {

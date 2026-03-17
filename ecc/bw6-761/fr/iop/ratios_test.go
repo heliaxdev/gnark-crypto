@@ -8,10 +8,10 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/fr"
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/fr/fft"
 
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 // getPermutation returns a deterministic permutation

@@ -8,7 +8,7 @@ package hash_to_field
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
 )
 
 func TestHashInterface(t *testing.T) {

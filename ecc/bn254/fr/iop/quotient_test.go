@@ -8,9 +8,9 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr/fft"
 )
 
 // computes x₃ in h(x₁,x₂,x₃) = x₁^{2}*x₂ + x₃ - x₁^{3}

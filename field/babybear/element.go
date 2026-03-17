@@ -17,8 +17,8 @@ import (
 	"strings"
 
 	"github.com/bits-and-blooms/bitset"
-	"github.com/consensys/gnark-crypto/field/hash"
-	"github.com/consensys/gnark-crypto/field/pool"
+	"github.com/heliaxdev/gnark-crypto/field/hash"
+	"github.com/heliaxdev/gnark-crypto/field/pool"
 )
 
 // Element represents a field element stored on 1 words (uint32)

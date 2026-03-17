@@ -4,9 +4,9 @@ import (
 	"path/filepath"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/config"
-	"github.com/consensys/gnark-crypto/internal/generator/edwards/eddsa/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/edwards/eddsa/template"
 )
 
 func Generate(conf config.TwistedEdwardsCurve, baseDir string, gen *common.Generator) error {

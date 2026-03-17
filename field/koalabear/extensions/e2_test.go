@@ -10,7 +10,7 @@ import (
 	"math/big"
 	"testing"
 
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 )

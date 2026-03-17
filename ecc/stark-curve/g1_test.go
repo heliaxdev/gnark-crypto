@@ -10,9 +10,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fp"
 
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fr"
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 )

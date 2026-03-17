@@ -11,7 +11,7 @@ import (
 	"math/big"
 	"math/bits"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
 )
 
 // PointAffine point on a twisted Edwards curve

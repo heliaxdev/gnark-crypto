@@ -13,7 +13,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fr"
 )
 
 // Memory management for polynomials

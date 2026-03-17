@@ -12,9 +12,9 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
 
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"

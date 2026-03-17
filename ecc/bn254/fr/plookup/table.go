@@ -11,14 +11,14 @@ import (
 	"math/big"
 	"sort"
 
-	bn254 "github.com/consensys/gnark-crypto/ecc/bn254"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr/fft"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr/permutation"
-	"github.com/consensys/gnark-crypto/ecc/bn254/kzg"
-	fiatshamir "github.com/consensys/gnark-crypto/fiat-shamir"
+	bn254 "github.com/heliaxdev/gnark-crypto/ecc/bn254"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr/permutation"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/kzg"
+	fiatshamir "github.com/heliaxdev/gnark-crypto/fiat-shamir"
 
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 var (

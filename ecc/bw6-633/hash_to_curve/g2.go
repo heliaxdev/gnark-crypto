@@ -8,7 +8,7 @@ package hash_to_curve
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fp"
 )
 
 // Note: This only works for simple extensions

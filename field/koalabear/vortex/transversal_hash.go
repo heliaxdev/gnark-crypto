@@ -1,9 +1,9 @@
 package vortex
 
 import (
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/field/koalabear/sis"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/sis"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // transversalHash hashes the columns of codewords, using SIS by default, unless ots (="other than sis") is not nil.

@@ -11,10 +11,10 @@ import (
 	"runtime"
 	"sync/atomic"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
-	"github.com/consensys/gnark-crypto/ecc/bn254/internal/fptower"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // G2Affine is a point in affine coordinates (x,y)

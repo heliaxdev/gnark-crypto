@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	fext "github.com/consensys/gnark-crypto/field/koalabear/extensions"
-	"github.com/consensys/gnark-crypto/field/koalabear/fft"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	fext "github.com/heliaxdev/gnark-crypto/field/koalabear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/fft"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // BatchEvalFextPolyLagrange evaluates extension field polynomials in Lagrange basis at the same point x

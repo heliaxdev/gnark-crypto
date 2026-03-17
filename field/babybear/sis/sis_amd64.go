@@ -8,7 +8,7 @@
 package sis
 
 import (
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 )
 
 // q + r'.r = 1, i.e., qInvNeg = - q⁻¹ mod r

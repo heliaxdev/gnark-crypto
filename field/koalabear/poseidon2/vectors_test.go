@@ -7,7 +7,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
 	"github.com/stretchr/testify/require"
 )
 

@@ -11,11 +11,11 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bn254"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
-	"github.com/consensys/gnark-crypto/ecc/bn254/kzg"
-	"github.com/consensys/gnark-crypto/utils/testutils"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/kzg"
+	"github.com/heliaxdev/gnark-crypto/utils/testutils"
 	"github.com/stretchr/testify/require"
 )
 

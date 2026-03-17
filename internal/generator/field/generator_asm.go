@@ -9,9 +9,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/internal/generator/field/asm/amd64"
-	"github.com/consensys/gnark-crypto/internal/generator/field/asm/arm64"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/asm/amd64"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/asm/arm64"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 )
 
 var (

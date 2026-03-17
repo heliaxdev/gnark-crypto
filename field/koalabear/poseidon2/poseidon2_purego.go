@@ -8,7 +8,7 @@
 package poseidon2
 
 import (
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 func permutation24_avx512(input []fr.Element, roundKeys [][]fr.Element) {

@@ -9,9 +9,9 @@ import (
 	"crypto/rand"
 	"fmt"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	curve "github.com/consensys/gnark-crypto/ecc/bw6-633"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	curve "github.com/heliaxdev/gnark-crypto/ecc/bw6-633"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
 )
 
 // This example demonstrates how to use the Pedersen commitment scheme

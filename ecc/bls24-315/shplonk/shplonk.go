@@ -10,11 +10,11 @@ import (
 	"hash"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	bls24315 "github.com/consensys/gnark-crypto/ecc/bls24-315"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/kzg"
-	fiatshamir "github.com/consensys/gnark-crypto/fiat-shamir"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	bls24315 "github.com/heliaxdev/gnark-crypto/ecc/bls24-315"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/kzg"
+	fiatshamir "github.com/heliaxdev/gnark-crypto/fiat-shamir"
 )
 
 var (

@@ -8,9 +8,9 @@ package starkcurve
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fp"
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fr"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fr"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // G1Affine is a point in affine coordinates (x,y)

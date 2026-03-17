@@ -11,8 +11,8 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/twistededwards"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/twistededwards"
 )
 
 // cf point.go (ugly copy)

@@ -8,12 +8,12 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
-	"github.com/consensys/gnark-crypto/field/babybear/fft"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear/fft"
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/utils"
 
 	"bytes"
 	"reflect"

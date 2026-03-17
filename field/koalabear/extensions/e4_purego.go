@@ -8,7 +8,7 @@
 package extensions
 
 import (
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 func mulAccByElement_avx512(alpha *E4, scale *fr.Element, res *E4, N uint64) {

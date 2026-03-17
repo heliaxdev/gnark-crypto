@@ -16,8 +16,8 @@ import (
 	"encoding/binary"
 	"math/rand/v2"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
-	"github.com/consensys/gnark-crypto/field/babybear/fft"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear/fft"
 	"github.com/stretchr/testify/require"
 )
 

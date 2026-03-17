@@ -11,7 +11,7 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
 )
 
 var errWrongSize = errors.New("wrong size buffer")

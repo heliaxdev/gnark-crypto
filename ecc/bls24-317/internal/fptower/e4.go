@@ -6,7 +6,7 @@ package fptower
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fp"
 )
 
 // E4 is a degree two finite field extension of fp2

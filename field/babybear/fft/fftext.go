@@ -9,12 +9,12 @@ import (
 	"math/big"
 	"math/bits"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/internal/parallel"
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/utils"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
-	fext "github.com/consensys/gnark-crypto/field/babybear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	fext "github.com/heliaxdev/gnark-crypto/field/babybear/extensions"
 )
 
 // FFTExt computes the discrete Fourier transform of a slice of extension field elements.

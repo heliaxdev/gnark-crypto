@@ -5,7 +5,7 @@ import (
 	"io"
 
 	"github.com/consensys/bavard/arm64"
-	"github.com/consensys/gnark-crypto/internal/generator/field/asm/amd64"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/asm/amd64"
 )
 
 // vRegNum extracts the numeric register ID from a VectorRegister (V0 -> 0, V31 -> 31)

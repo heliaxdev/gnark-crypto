@@ -12,9 +12,9 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/internal/fptower"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
 
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"

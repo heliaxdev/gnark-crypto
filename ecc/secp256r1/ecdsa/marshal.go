@@ -11,8 +11,8 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256r1"
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fr"
 )
 
 var errWrongSize = errors.New("wrong size buffer")

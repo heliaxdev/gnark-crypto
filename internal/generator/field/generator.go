@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 )
 
 type Generator = common.Generator

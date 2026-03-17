@@ -6,7 +6,7 @@
 package secp256k1
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fp"
 )
 
 type batchOpG1Affine struct {

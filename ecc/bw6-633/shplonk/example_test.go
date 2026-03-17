@@ -9,8 +9,8 @@ import (
 	"crypto/sha256"
 	"fmt"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/kzg"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/kzg"
 )
 
 // This example shows how to batch open a list of polynomials on a set of points,

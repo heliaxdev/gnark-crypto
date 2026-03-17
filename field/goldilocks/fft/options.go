@@ -8,7 +8,7 @@ package fft
 import (
 	"runtime"
 
-	"github.com/consensys/gnark-crypto/field/goldilocks"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks"
 )
 
 // Option defines option for altering the behavior of FFT methods.

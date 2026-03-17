@@ -11,10 +11,10 @@ import (
 	"math/bits"
 	"runtime"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	curve "github.com/consensys/gnark-crypto/ecc/bls24-317"
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fr"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	curve "github.com/heliaxdev/gnark-crypto/ecc/bls24-317"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fr"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // ToLagrangeG1 in place transform of coeffs canonical form into Lagrange form.

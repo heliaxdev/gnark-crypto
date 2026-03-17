@@ -1,7 +1,7 @@
 package field
 
 import (
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 )
 
 type Option func(*generatorConfig)

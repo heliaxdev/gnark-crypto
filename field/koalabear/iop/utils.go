@@ -6,7 +6,7 @@
 package iop
 
 import (
-	"github.com/consensys/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 //----------------------------------------------------

@@ -9,8 +9,8 @@ import (
 	"hash"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fr"
-	gnarkHash "github.com/consensys/gnark-crypto/hash"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fr"
+	gnarkHash "github.com/heliaxdev/gnark-crypto/hash"
 )
 
 // NewMerkleDamgardHasher returns a Poseidon2 hasher using the Merkle-Damgard

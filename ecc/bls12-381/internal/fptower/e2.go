@@ -8,7 +8,7 @@ package fptower
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
 )
 
 // E2 is a degree two finite field extension of fp.Element

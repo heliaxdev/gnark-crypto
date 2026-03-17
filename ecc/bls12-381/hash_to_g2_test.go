@@ -6,14 +6,14 @@
 package bls12381
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fp"
 
 	"math/rand"
 	"strings"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/hash_to_curve"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/internal/fptower"
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 )

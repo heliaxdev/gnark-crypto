@@ -6,7 +6,7 @@
 package hash_to_curve
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
 )
 
 // G1Sgn0 is an algebraic substitute for the notion of sign in ordered fields.

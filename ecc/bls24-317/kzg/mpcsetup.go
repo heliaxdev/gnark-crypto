@@ -14,10 +14,10 @@ import (
 	"io"
 	"math/big"
 
-	curve "github.com/consensys/gnark-crypto/ecc/bls24-317"
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/mpcsetup"
-	"github.com/consensys/gnark-crypto/utils"
+	curve "github.com/heliaxdev/gnark-crypto/ecc/bls24-317"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/mpcsetup"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 type MpcSetup struct {

@@ -15,7 +15,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 	"github.com/stretchr/testify/require"

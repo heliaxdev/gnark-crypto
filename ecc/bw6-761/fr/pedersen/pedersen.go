@@ -11,9 +11,9 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	curve "github.com/consensys/gnark-crypto/ecc/bw6-761"
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	curve "github.com/heliaxdev/gnark-crypto/ecc/bw6-761"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/fr"
 )
 
 // ProvingKey for committing and proofs of knowledge

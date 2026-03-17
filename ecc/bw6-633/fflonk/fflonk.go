@@ -10,10 +10,10 @@ import (
 	"hash"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr/fft"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/kzg"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/shplonk"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/kzg"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/shplonk"
 )
 
 var (

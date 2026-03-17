@@ -15,10 +15,10 @@ import (
 	"io"
 	"math/big"
 
-	bw6633 "github.com/consensys/gnark-crypto/ecc/bw6-633"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fp"
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
-	"github.com/consensys/gnark-crypto/signature"
+	bw6633 "github.com/heliaxdev/gnark-crypto/ecc/bw6-633"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/signature"
 )
 
 const (

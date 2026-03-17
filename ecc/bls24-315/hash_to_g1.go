@@ -6,8 +6,8 @@
 package bls24315
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/hash_to_curve"
 )
 
 // MapToG1 invokes the SSWU map, and guarantees that the result is in G1.

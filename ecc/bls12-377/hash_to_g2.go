@@ -6,9 +6,9 @@
 package bls12377
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/hash_to_curve"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/internal/fptower"
 )
 
 // MapToG2 invokes the SSWU map, and guarantees that the result is in G2.

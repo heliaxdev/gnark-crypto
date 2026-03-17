@@ -8,7 +8,7 @@
 package sis
 
 import (
-	"github.com/consensys/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 // q + r'.r = 1, i.e., qInvNeg = - q⁻¹ mod r

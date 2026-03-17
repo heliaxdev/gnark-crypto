@@ -8,7 +8,7 @@ package fft
 import (
 	"runtime"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 )
 
 // Option defines option for altering the behavior of FFT methods.

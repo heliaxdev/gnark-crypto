@@ -10,9 +10,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/kzg"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/kzg"
 	"github.com/stretchr/testify/require"
 )
 

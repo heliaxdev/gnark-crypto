@@ -21,7 +21,7 @@
 // only a specific hash, then import the corresponding package directly, e.g.
 // [github.com/consensys/gnark-crypto/ecc/bn254/fr/mimc]. The import format should be:
 //
-//	import _ "github.com/consensys/gnark-crypto/ecc/bn254/fr/mimc"
+//	import _ "github.com/heliaxdev/gnark-crypto/ecc/bn254/fr/mimc"
 //
 // # Length extension attack
 //

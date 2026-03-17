@@ -15,10 +15,10 @@ import (
 
 	"fmt"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr"
-	"github.com/consensys/gnark-crypto/ecc/bn254/fr/mimc"
-	"github.com/consensys/gnark-crypto/ecc/bn254/twistededwards"
-	"github.com/consensys/gnark-crypto/hash"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fr/mimc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/twistededwards"
+	"github.com/heliaxdev/gnark-crypto/hash"
 )
 
 func Example() {

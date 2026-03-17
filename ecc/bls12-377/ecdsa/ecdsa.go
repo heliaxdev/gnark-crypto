@@ -15,10 +15,10 @@ import (
 	"io"
 	"math/big"
 
-	bls12377 "github.com/consensys/gnark-crypto/ecc/bls12-377"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
-	"github.com/consensys/gnark-crypto/signature"
+	bls12377 "github.com/heliaxdev/gnark-crypto/ecc/bls12-377"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/signature"
 )
 
 const (

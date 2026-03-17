@@ -11,12 +11,12 @@ import (
 	"math/big"
 	"math/bits"
 
-	bls12381 "github.com/consensys/gnark-crypto/ecc/bls12-381"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr/fft"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/kzg"
-	fiatshamir "github.com/consensys/gnark-crypto/fiat-shamir"
-	"github.com/consensys/gnark-crypto/utils"
+	bls12381 "github.com/heliaxdev/gnark-crypto/ecc/bls12-381"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fr/fft"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/kzg"
+	fiatshamir "github.com/heliaxdev/gnark-crypto/fiat-shamir"
+	"github.com/heliaxdev/gnark-crypto/utils"
 )
 
 var (

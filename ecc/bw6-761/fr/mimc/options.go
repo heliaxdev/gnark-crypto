@@ -6,7 +6,7 @@
 package mimc
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/fr"
 )
 
 // Option defines option for altering the behavior of the MiMC hasher.

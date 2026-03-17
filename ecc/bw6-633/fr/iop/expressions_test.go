@@ -8,7 +8,7 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fr"
 )
 
 func TestEvaluate(t *testing.T) {

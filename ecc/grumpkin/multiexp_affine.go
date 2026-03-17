@@ -6,7 +6,7 @@
 package grumpkin
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
 )
 
 type batchOpG1Affine struct {

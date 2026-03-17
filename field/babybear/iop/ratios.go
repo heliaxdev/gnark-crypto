@@ -12,12 +12,12 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/utils"
 
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
-	"github.com/consensys/gnark-crypto/field/babybear/fft"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear/fft"
 )
 
 // errors related to the computation of the quotient and the ratios.

@@ -8,10 +8,10 @@ import (
 	"strings"
 
 	"github.com/consensys/bavard"
-	eccconfig "github.com/consensys/gnark-crypto/internal/generator/config"
-	"github.com/consensys/gnark-crypto/internal/generator/field/asm/amd64"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
-	"github.com/consensys/gnark-crypto/internal/generator/field/template"
+	eccconfig "github.com/heliaxdev/gnark-crypto/internal/generator/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/asm/amd64"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/template"
 )
 
 func generateFFT(F *config.Field, fft *config.FFT, outputDir string) error {

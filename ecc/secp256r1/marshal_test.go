@@ -10,7 +10,7 @@ import (
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fp"
 )
 
 func TestG1AffineSerialization(t *testing.T) {

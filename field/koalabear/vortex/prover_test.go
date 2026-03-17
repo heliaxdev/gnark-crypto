@@ -8,9 +8,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	fext "github.com/consensys/gnark-crypto/field/koalabear/extensions"
-	"github.com/consensys/gnark-crypto/field/koalabear/sis"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	fext "github.com/heliaxdev/gnark-crypto/field/koalabear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/sis"
 	"github.com/stretchr/testify/require"
 )
 

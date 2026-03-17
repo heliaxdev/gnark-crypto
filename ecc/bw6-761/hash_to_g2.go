@@ -6,8 +6,8 @@
 package bw6761
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/fp"
-	"github.com/consensys/gnark-crypto/ecc/bw6-761/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-761/hash_to_curve"
 )
 
 // MapToG2 invokes the SSWU map, and guarantees that the result is in G2.

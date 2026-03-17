@@ -5,8 +5,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254"
-	"github.com/consensys/gnark-crypto/utils/unsafe"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254"
+	"github.com/heliaxdev/gnark-crypto/utils/unsafe"
 	"github.com/stretchr/testify/require"
 )
 

@@ -6,8 +6,8 @@
 package secp256k1
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fp"
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/hash_to_curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/hash_to_curve"
 )
 
 // MapToG1 invokes the SVDW map, and guarantees that the result is in G1.

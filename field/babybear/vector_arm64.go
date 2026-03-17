@@ -8,8 +8,8 @@
 package babybear
 
 import (
-	_ "github.com/consensys/gnark-crypto/field/asm/element_31b"
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	_ "github.com/heliaxdev/gnark-crypto/field/asm/element_31b"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 )
 
 const mu = 18446744071696285697

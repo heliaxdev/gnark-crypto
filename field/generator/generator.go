@@ -5,8 +5,8 @@
 package generator
 
 import (
-	"github.com/consensys/gnark-crypto/internal/generator/field"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 )
 
 // Option is a functional option for the generator.

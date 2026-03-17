@@ -6,7 +6,7 @@
 package fft
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fr"
 )
 
 func innerDIFWithTwiddles(a []fr.Element, twiddles []fr.Element, start, end, m int) {

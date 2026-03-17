@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/goldilocks"
+	"github.com/heliaxdev/gnark-crypto/field/goldilocks"
 	"github.com/stretchr/testify/require"
 )
 

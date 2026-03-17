@@ -6,7 +6,7 @@
 package fptower
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fp"
 )
 
 // E3 is a degree-three finite field extension of fp

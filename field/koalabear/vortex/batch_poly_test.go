@@ -3,10 +3,10 @@ package vortex
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	fext "github.com/consensys/gnark-crypto/field/koalabear/extensions"
-	"github.com/consensys/gnark-crypto/field/koalabear/fft"
-	"github.com/consensys/gnark-crypto/utils"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	fext "github.com/heliaxdev/gnark-crypto/field/koalabear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/fft"
+	"github.com/heliaxdev/gnark-crypto/utils"
 	"github.com/stretchr/testify/require"
 )
 

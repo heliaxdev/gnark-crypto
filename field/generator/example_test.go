@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/consensys/gnark-crypto/field/generator"
+	"github.com/heliaxdev/gnark-crypto/field/generator"
 )
 
 func ExampleGenerate() {

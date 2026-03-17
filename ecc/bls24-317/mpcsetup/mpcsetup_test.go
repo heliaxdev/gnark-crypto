@@ -10,9 +10,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	curve "github.com/consensys/gnark-crypto/ecc/bls24-317"
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	curve "github.com/heliaxdev/gnark-crypto/ecc/bls24-317"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fr"
 	"github.com/stretchr/testify/require"
 )
 

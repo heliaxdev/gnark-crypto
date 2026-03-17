@@ -12,9 +12,9 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls24-315/twistededwards"
-	"github.com/consensys/gnark-crypto/signature"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-315/twistededwards"
+	"github.com/heliaxdev/gnark-crypto/signature"
 	"golang.org/x/crypto/blake2b"
 )
 

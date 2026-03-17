@@ -8,7 +8,7 @@ package shplonk
 import (
 	"io"
 
-	bls24315 "github.com/consensys/gnark-crypto/ecc/bls24-315"
+	bls24315 "github.com/heliaxdev/gnark-crypto/ecc/bls24-315"
 )
 
 func (proof *OpeningProof) ReadFrom(r io.Reader) (int64, error) {

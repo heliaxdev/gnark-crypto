@@ -16,10 +16,10 @@ import (
 	"io"
 	"math/big"
 
-	starkcurve "github.com/consensys/gnark-crypto/ecc/stark-curve"
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fp"
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fr"
-	"github.com/consensys/gnark-crypto/signature"
+	starkcurve "github.com/heliaxdev/gnark-crypto/ecc/stark-curve"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fr"
+	"github.com/heliaxdev/gnark-crypto/signature"
 )
 
 const (

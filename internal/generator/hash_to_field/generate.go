@@ -3,11 +3,11 @@ package hash_to_field
 import (
 	"path/filepath"
 
-	"github.com/consensys/gnark-crypto/internal/generator/common"
-	"github.com/consensys/gnark-crypto/internal/generator/field/config"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/common"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/field/config"
 
 	"github.com/consensys/bavard"
-	"github.com/consensys/gnark-crypto/internal/generator/hash_to_field/template"
+	"github.com/heliaxdev/gnark-crypto/internal/generator/hash_to_field/template"
 )
 
 func Generate(conf config.FieldDependency, baseDir string, gen *common.Generator) error {

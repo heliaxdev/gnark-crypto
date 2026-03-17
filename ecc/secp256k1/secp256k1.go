@@ -20,9 +20,9 @@ package secp256k1
 import (
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fp"
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fr"
 )
 
 // ID secp256k1 ID

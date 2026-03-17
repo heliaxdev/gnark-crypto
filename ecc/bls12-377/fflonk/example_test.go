@@ -8,8 +8,8 @@ package fflonk
 import (
 	"crypto/sha256"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fr"
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/kzg"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/kzg"
 )
 
 // This example demonstrates how to open a list of polynomials on a list of points.

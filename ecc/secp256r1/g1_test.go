@@ -10,9 +10,9 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fp"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256r1/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256r1/fr"
 
 	"github.com/leanovate/gopter"
 	"github.com/leanovate/gopter/prop"

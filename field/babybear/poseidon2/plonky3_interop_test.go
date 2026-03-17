@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"testing"
 
-	fr "github.com/consensys/gnark-crypto/field/babybear"
+	fr "github.com/heliaxdev/gnark-crypto/field/babybear"
 	"github.com/stretchr/testify/require"
 )
 

@@ -8,7 +8,7 @@ package iop
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 )
 
 func TestEvaluate(t *testing.T) {

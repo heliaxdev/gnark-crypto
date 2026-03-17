@@ -7,7 +7,7 @@
 
 package fptower
 
-import "github.com/consensys/gnark-crypto/utils/cpu"
+import "github.com/heliaxdev/gnark-crypto/utils/cpu"
 
 // supportAdx will be set only on amd64 that has MULX and ADDX instructions
 var (

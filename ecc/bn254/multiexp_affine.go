@@ -6,8 +6,8 @@
 package bn254
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bn254/fp"
-	"github.com/consensys/gnark-crypto/ecc/bn254/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254/internal/fptower"
 )
 
 type batchOpG1Affine struct {

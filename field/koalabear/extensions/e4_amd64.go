@@ -8,7 +8,7 @@
 package extensions
 
 import (
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 // indices used for gather (transpose) operation

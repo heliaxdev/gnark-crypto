@@ -8,9 +8,9 @@ package kzg
 import (
 	"io"
 
-	bw6633 "github.com/consensys/gnark-crypto/ecc/bw6-633"
+	bw6633 "github.com/heliaxdev/gnark-crypto/ecc/bw6-633"
 
-	"github.com/consensys/gnark-crypto/utils/unsafe"
+	"github.com/heliaxdev/gnark-crypto/utils/unsafe"
 )
 
 // WriteTo writes binary encoding of the ProvingKey

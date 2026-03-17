@@ -8,7 +8,7 @@ package poseidon2
 import (
 	"testing"
 
-	fr "github.com/consensys/gnark-crypto/field/goldilocks"
+	fr "github.com/heliaxdev/gnark-crypto/field/goldilocks"
 )
 
 func TestMulMulInternalInPlaceWidth8(t *testing.T) {

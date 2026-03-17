@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
 	"github.com/stretchr/testify/require"
 )
 

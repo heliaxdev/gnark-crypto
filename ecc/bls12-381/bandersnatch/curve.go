@@ -9,8 +9,8 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-381/fr"
 )
 
 // CurveParams curve parameters: Ax^2 + y^2 = 1 + Dx^2*y^2

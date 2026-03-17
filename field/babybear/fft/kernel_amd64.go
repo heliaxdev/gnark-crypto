@@ -8,8 +8,8 @@
 package fft
 
 import (
-	"github.com/consensys/gnark-crypto/field/babybear"
-	"github.com/consensys/gnark-crypto/utils/cpu"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/utils/cpu"
 )
 
 // q + r'.r = 1, i.e., qInvNeg = - q⁻¹ mod r

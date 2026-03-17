@@ -16,10 +16,10 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/secp256k1"
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fp"
-	"github.com/consensys/gnark-crypto/ecc/secp256k1/fr"
-	"github.com/consensys/gnark-crypto/signature"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/secp256k1/fr"
+	"github.com/heliaxdev/gnark-crypto/signature"
 )
 
 const (

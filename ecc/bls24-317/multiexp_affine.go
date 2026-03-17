@@ -6,8 +6,8 @@
 package bls24317
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fp"
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/internal/fptower"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/internal/fptower"
 )
 
 type batchOpG1Affine struct {

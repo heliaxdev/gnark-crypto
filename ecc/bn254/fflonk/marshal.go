@@ -8,7 +8,7 @@ package fflonk
 import (
 	"io"
 
-	"github.com/consensys/gnark-crypto/ecc/bn254"
+	"github.com/heliaxdev/gnark-crypto/ecc/bn254"
 )
 
 // ReadFrom decodes OpeningProof data from reader.

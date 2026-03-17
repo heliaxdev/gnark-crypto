@@ -1,6 +1,6 @@
 package poseidon2
 
-import "github.com/consensys/gnark-crypto/ecc/bn254/fr"
+import "github.com/heliaxdev/gnark-crypto/ecc/bn254/fr"
 
 // Parameters generated from
 // https://github.com/HorizenLabs/poseidon2/blob/main/poseidon2_rust_params.sage

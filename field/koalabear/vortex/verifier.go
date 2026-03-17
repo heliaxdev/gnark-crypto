@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	fext "github.com/consensys/gnark-crypto/field/koalabear/extensions"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	fext "github.com/heliaxdev/gnark-crypto/field/koalabear/extensions"
 )
 
 // VerifierInput collects all the inputs to the verifier

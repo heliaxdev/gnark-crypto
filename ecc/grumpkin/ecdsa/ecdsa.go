@@ -15,10 +15,10 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin"
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fp"
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
-	"github.com/consensys/gnark-crypto/signature"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/signature"
 )
 
 const (

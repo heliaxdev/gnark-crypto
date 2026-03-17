@@ -8,7 +8,7 @@ package extensions
 import (
 	"math/big"
 
-	fr "github.com/consensys/gnark-crypto/field/koalabear"
+	fr "github.com/heliaxdev/gnark-crypto/field/koalabear"
 )
 
 // E2 is a degree two finite field extension of fr.Element

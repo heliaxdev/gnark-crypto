@@ -8,7 +8,7 @@ package hash_to_curve
 import (
 	"sync"
 
-	"github.com/consensys/gnark-crypto/ecc/bls12-377/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls12-377/fp"
 )
 
 // Note: This only works for simple extensions

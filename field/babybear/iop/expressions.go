@@ -9,8 +9,8 @@ import (
 	"errors"
 	"math/bits"
 
-	"github.com/consensys/gnark-crypto/field/babybear"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/field/babybear"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // Expression represents a multivariate polynomial.

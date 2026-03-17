@@ -6,7 +6,7 @@
 package bw6633
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bw6-633/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bw6-633/fp"
 )
 
 type batchOpG1Affine struct {

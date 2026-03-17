@@ -4,9 +4,9 @@ import (
 	"errors"
 	"hash"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/field/koalabear/poseidon2"
-	"github.com/consensys/gnark-crypto/internal/parallel"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/poseidon2"
+	"github.com/heliaxdev/gnark-crypto/internal/parallel"
 )
 
 // Hash represents a hash as they occur in Merkle trees

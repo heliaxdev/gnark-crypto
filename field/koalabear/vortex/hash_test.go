@@ -3,9 +3,9 @@ package vortex
 import (
 	"testing"
 
-	"github.com/consensys/gnark-crypto/field/koalabear"
-	"github.com/consensys/gnark-crypto/field/koalabear/poseidon2"
-	"github.com/consensys/gnark-crypto/hash"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear"
+	"github.com/heliaxdev/gnark-crypto/field/koalabear/poseidon2"
+	"github.com/heliaxdev/gnark-crypto/hash"
 )
 
 // TODO @gbotrel keeping that here for now, but we should clean up the API and packages

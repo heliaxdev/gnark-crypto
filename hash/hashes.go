@@ -143,7 +143,7 @@ func (m Hash) New() hash.Hash {
 	pkgname = strings.ToLower(pkgname)
 	pkgname = strings.ReplaceAll(pkgname, "_", "-")
 	msg := fmt.Sprintf(`requested hash function #%s not registered. Import the corresponding package to register it:
-	import _ "github.com/consensys/gnark-crypto/ecc/%s/fr/mimc"`, m.String(), pkgname)
+	import _ "github.com/heliaxdev/gnark-crypto/ecc/%s/fr/mimc"`, m.String(), pkgname)
 	panic(msg)
 }
 

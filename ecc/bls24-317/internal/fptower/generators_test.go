@@ -1,7 +1,7 @@
 package fptower
 
 import (
-	"github.com/consensys/gnark-crypto/ecc/bls24-317/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc/bls24-317/fp"
 	"github.com/leanovate/gopter"
 )
 

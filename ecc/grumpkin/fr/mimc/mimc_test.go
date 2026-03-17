@@ -9,9 +9,9 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr"
-	"github.com/consensys/gnark-crypto/ecc/grumpkin/fr/mimc"
-	fiatshamir "github.com/consensys/gnark-crypto/fiat-shamir"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr"
+	"github.com/heliaxdev/gnark-crypto/ecc/grumpkin/fr/mimc"
+	fiatshamir "github.com/heliaxdev/gnark-crypto/fiat-shamir"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

@@ -18,8 +18,8 @@
 package starkcurve
 
 import (
-	"github.com/consensys/gnark-crypto/ecc"
-	"github.com/consensys/gnark-crypto/ecc/stark-curve/fp"
+	"github.com/heliaxdev/gnark-crypto/ecc"
+	"github.com/heliaxdev/gnark-crypto/ecc/stark-curve/fp"
 )
 
 // ID stark_curve ID
