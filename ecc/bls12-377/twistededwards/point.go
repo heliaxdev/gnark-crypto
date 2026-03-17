@@ -51,12 +51,12 @@ func (p *PointAffine) Bytes() [sizePointCompressed]byte {
 	var mask uint
 
 	y := p.Y.Bytes()
-
 	if p.X.LexicographicallyLargest() {
 		mask = mCompressedNegative
 	} else {
 		mask = mCompressedPositive
 	}
+
 	// p.Y must be in little endian
 	y[0] |= byte(mask) // msb of y
 	for i, j := 0, sizePointCompressed-1; i < j; i, j = i+1, j-1 {

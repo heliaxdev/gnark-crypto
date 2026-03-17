@@ -51,12 +51,12 @@ func (p *PointAffine) Bytes() [sizePointCompressed]byte {
 	var mask uint
 
 	y := p.Y.Bytes()
-
 	if p.X.LexicographicallyLargest() {
 		mask = mCompressedNegative
 	} else {
 		mask = mCompressedPositive
 	}
+
 	// p.Y must be in little endian
 	y[0] |= byte(mask) // msb of y
 	for i, j := 0, sizePointCompressed-1; i < j; i, j = i+1, j-1 {
@@ -166,6 +166,23 @@ func (p *PointAffine) IsOnCurve() bool {
 	rhs.SetOne().Add(&rhs, &tmp)
 
 	return lhs.Equal(&rhs)
+}
+
+// IsInSubGroup checks if a point is in the prime subgroup (and on the curve).
+// It performs a scalar multiplication by the prime subgroup order.
+func (p *PointAffine) IsInSubGroup() bool {
+	if !p.IsOnCurve() {
+		return false
+	}
+	if p.IsZero() {
+		return true
+	}
+
+	var res, _p PointExtended
+	_p.FromAffine(p)
+	res.ScalarMultiplication(&_p, &curveParams.Order)
+
+	return res.IsZero()
 }
 
 // Neg sets p to -p1 and returns it
