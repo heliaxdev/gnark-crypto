@@ -223,6 +223,25 @@ func (p *PointAffine) IsInSubGroup() bool {
 {{- end}}
 {{- end}}
 
+{{- if eq .Cofactor "8"}}
+// IsInSubGroup checks if a point is in the prime subgroup (and on the curve).
+// It performs a scalar multiplication by the prime subgroup order.
+func (p *PointAffine) IsInSubGroup() bool {
+	if !p.IsOnCurve() {
+		return false
+	}
+	if p.IsZero() {
+		return true
+	}
+
+	var res, _p PointExtended
+	_p.FromAffine(p)
+	res.ScalarMultiplication(&_p, &curveParams.Order)
+
+	return res.IsZero()
+}
+{{- end}}
+
 // Neg sets p to -p1 and returns it
 func (p *PointAffine) Neg(p1 *PointAffine) *PointAffine {
 	p.X.Neg(&p1.X)
